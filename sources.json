@@ -54,6 +54,28 @@
         "downloadURL": "https://github.com/sebastianov92/Zorn/releases",
         "size": 0
       }
+    },
+    {
+      "name": "Neura",
+      "bundleIdentifier": "com.sebastian.neura",
+      "developerName": "Zorn",
+      "subtitle": "Una tarea a la vez, según tu energía.",
+      "localizedDescription": "Planificador para cerebros neurodivergentes. Muestra una sola tarea a la vez, elegida según tu energía, la hora y lo que ya aprendió de vos. Listas con dificultad alta, media y baja, agregar rápido, energía estimada durante el día, ayuda de IA para calificar tareas, dividirlas y escribir mensajes, temporizador que se vacía, rutinas y resumen semanal. Todo queda en tu iPhone.",
+      "iconURL": "https://raw.githubusercontent.com/sebastianov92/Zorn/main/apps/neura/icon.png",
+      "tintColor": "16211F",
+      "category": "productivity",
+      "minOSVersion": "26.0",
+      "screenshotURLs": [],
+      "repo": "sebastianov92/Zorn",
+      "tagPrefix": "neura-",
+      "assetPattern": "\\.ipa$",
+      "fallbackVersion": {
+        "version": "0.9.1",
+        "date": "2026-12-09",
+        "localizedDescription": "Primer release.",
+        "downloadURL": "https://github.com/sebastianov92/Zorn/releases",
+        "size": 0
+      }
     }
   ],
   "news": []
