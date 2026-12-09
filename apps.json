@@ -633,6 +633,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.9.2",
+          "date": "2026-12-09",
+          "localizedDescription": "Now tab: Focus | All. All shows your energy, what to do now, what is left today and all your lists by difficulty. Tap the Now card to go back to one task.",
+          "downloadURL": "https://github.com/sebastianov92/Zorn/releases/download/neura-0.9.2/Neura.ipa",
+          "size": 3429672,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.9.1",
           "date": "2026-12-09",
           "localizedDescription": "Lists by difficulty (high, medium, low), quick add, AI difficulty and icons, task suggestions per list, estimated energy. Now screen redesigned: neutral background, the difficulty color drains with the timer, energy at the top, a lighter task when energy is low.",
