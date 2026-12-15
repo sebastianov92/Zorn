@@ -633,6 +633,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.9.5",
+          "date": "2026-12-15",
+          "localizedDescription": "Energy, social battery and stress colored by level (stress inverted).",
+          "downloadURL": "https://github.com/sebastianov92/Zorn/releases/download/neura-0.9.5/Neura.ipa",
+          "size": 3465644,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.9.4",
           "date": "2026-12-15",
           "localizedDescription": "Large text sizes: Focus and All adapt (stacked buttons, full titles).",
