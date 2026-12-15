@@ -633,6 +633,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.9.4",
+          "date": "2026-12-15",
+          "localizedDescription": "Large text sizes: Focus and All adapt (stacked buttons, full titles).",
+          "downloadURL": "https://github.com/sebastianov92/Zorn/releases/download/neura-0.9.4/Neura.ipa",
+          "size": 3463252,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.9.3",
           "date": "2026-12-15",
           "localizedDescription": "Calmer look: difficulty shown as a thin planner tab instead of colored pills and circles, lighter type, no sparkles, energy in its own moss color, check-in as a rising meter.",
