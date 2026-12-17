@@ -633,6 +633,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.9.8",
+          "date": "2026-12-17",
+          "localizedDescription": "Check-in scale from 1 to 10 in four zones (Low, Okay, Good, Full), in the app, the notification and the widget.",
+          "downloadURL": "https://github.com/sebastianov92/Zorn/releases/download/neura-0.9.8/Neura.ipa",
+          "size": 3612912,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.9.7",
           "date": "2026-12-17",
           "localizedDescription": "Check-in scale inside the notification, zoned check-in widget.",
