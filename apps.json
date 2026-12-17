@@ -633,6 +633,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.9.7",
+          "date": "2026-12-17",
+          "localizedDescription": "Answer the check-in scale inside the notification, and a check-in widget with zoned bars.",
+          "downloadURL": "https://github.com/sebastianov92/Zorn/releases/download/neura-0.9.7/Neura.ipa",
+          "size": 3607757,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.9.6",
           "date": "2026-12-15",
           "localizedDescription": "Check-in scale in rising zones with a slider, inspired by effort rating.",
