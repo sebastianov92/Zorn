@@ -635,7 +635,7 @@
         {
           "version": "0.9.9",
           "date": "2026-12-17",
-          "localizedDescription": "Check-in notifications open straight to the scale, without the old answer menu.",
+          "localizedDescription": "Check-in notifications without the old answer menu.",
           "downloadURL": "https://github.com/sebastianov92/Zorn/releases/download/neura-0.9.9/Neura.ipa",
           "size": 3606870,
           "minOSVersion": "26.0"
@@ -643,7 +643,7 @@
         {
           "version": "0.9.8",
           "date": "2026-12-17",
-          "localizedDescription": "Check-in scale from 1 to 10 in four zones (Low, Okay, Good, Full), in the app, the notification and the widget.",
+          "localizedDescription": "Check-in scale from 1 to 10 in four zones.",
           "downloadURL": "https://github.com/sebastianov92/Zorn/releases/download/neura-0.9.8/Neura.ipa",
           "size": 3612912,
           "minOSVersion": "26.0"
